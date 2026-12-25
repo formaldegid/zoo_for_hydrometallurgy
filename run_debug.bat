@@ -1,0 +1,1 @@
+@echo off\ncd /d "%~dp0"\nset PYTHONPATH=%CD%\\src\npython -X faulthandler run.py > startup_console.log 2>&1\necho.\necho Application exited. Log: startup_console.log\nif exist startup_error.log echo Python traceback: startup_error.log\npause\n

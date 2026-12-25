@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\E6JIAH\Desktop\ii_zoo\iizoo3\src\app\gui.py", line 690, in download_zenodo_file
+    if not rec['files']:
+           ~~~^^^^^^^^^
+KeyError: 'files'
